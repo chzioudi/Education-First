@@ -1,0 +1,130 @@
+.home{
+    background-color: var(--color1);
+    padding: 100px 0;
+}
+
+.home-header{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     
+   justify-content: center;
+}
+
+.home-header span{color: transparent;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-text-stroke-width: 0.5px ;
+  -webkit-text-stroke-color: var(--color2);
+     font-size: 30px;
+    font-weight: 500;
+}
+.home-header h1{
+    text-transform: uppercase;
+    font-size: 60px;
+   color: var(--color1);
+   font-weight: 800;
+   text-shadow: 3px 2px 5px var(--color3);
+}
+.home-header p{
+    color: var(--color3);
+    font-size: 22px;
+    text-transform: capitalize;
+    line-height: 1.5;
+    padding: 20px 10px;
+}
+.account{
+    color: var(--color3);
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    text-align: center;
+}
+.account a{
+    color: var(--color3);
+    padding: 10px 15px;
+    border-radius:4px ;
+    font-weight: 500;
+    transition: all .4s linear;
+
+}
+.account a.login{
+    border: solid 1px var(--color2);
+    margin-right: 20px;
+}
+.account a.login:hover{
+    color: var(--color2);
+    border: solid 1px var(--color3);
+}
+.account a.btn-join{
+    background-color: var(--color2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    color: var(--color3);
+    text-transform: uppercase;
+    transition: all .4s linear;
+}
+.account a.btn-join:hover{
+    background-color: var(--color3);
+    color: var(--color2);
+}
+.card-container{
+    display: flex;
+    gap:15px;
+    margin-top: 50px;
+    
+}
+.card{
+
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color3);
+    color: var(--color1);
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+.card h3{
+    font-size: 20px;
+    margin-top: 20px ;
+    opacity: 0.7;
+    text-transform: uppercase;
+
+}
+.card p{
+    font-size: 14px;
+    padding: 10px 0;
+    opacity: 0.8;
+    color: var(--color1);
+}
+.card .img-card{
+     border-radius: 4px;
+    display: block;
+    height: auto;
+    width: 50px;
+    font-size: 30px;
+    text-align: center;
+    padding: 8px;
+}
+.card .righa{
+    margin-top: 16px;
+    margin-bottom: 3px;
+    background-color: var(--color2);
+    height: 5px;
+    width: 70px;
+    border-radius: 5px;
+}
+@media screen  and (max-width:768px){
+    .home-header h1{
+        font-size: 45px;
+    }
+    .home-header p{
+        font-size: 18px;
+    }
+    .home-header span{
+        font-size: 25px;
+    }
+    .card-container{
+        flex-direction: column;
+    }
+}

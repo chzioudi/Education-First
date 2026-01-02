@@ -1,0 +1,31 @@
+.footer{
+    background-color: var(--color1);
+    color: var(--color3);
+    padding: 50px 0;
+}
+.social{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 15px;
+    border-bottom: solid 1px var(--color3);
+}
+.social svg{
+    font-size: 30px;
+    color: var(--color2);
+    cursor: pointer;
+    transition: all .3S linear;
+}
+.social svg:hover{
+    color: var(--color3);
+}
+p{
+    color: var(--color3);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 20px ;
+}
+span{
+    color: var(--color2);
+}
